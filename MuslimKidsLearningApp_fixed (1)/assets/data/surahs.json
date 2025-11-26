@@ -1,0 +1,26 @@
+[
+  {
+    "title_en": "Al-Fatiha",
+    "title_ur": "الفاتحہ",
+    "subtitle_en": "The Opening",
+    "subtitle_ur": "ابتدائی سورہ",
+    "text_en": "In the name of Allah, the Most Merciful...",
+    "text_ur": "بِسْمِ اللَّهِ الرَّحْمَـٰنِ الرَّحِيمِ"
+  },
+  {
+    "title_en": "Al-Ikhlas",
+    "title_ur": "الاخلاص",
+    "subtitle_en": "Sincerity",
+    "subtitle_ur": "اخلاص",
+    "text_en": "Say: He is Allah, One.",
+    "text_ur": "قُلْ هُوَ اللَّهُ أَحَدٌ"
+  },
+  {
+    "title_en": "Al-Falaq",
+    "title_ur": "الفلق",
+    "subtitle_en": "The Daybreak",
+    "subtitle_ur": "الفلق",
+    "text_en": "Say: I seek refuge in the Lord of daybreak.",
+    "text_ur": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ"
+  }
+]
